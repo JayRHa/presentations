@@ -24,6 +24,14 @@ This repository contains scripts, demos and supporting material from my communit
 
 ## Quickstart
 
+| Event | Material | Demo status |
+| --- | --- | --- |
+| MMS Miami 2023 | [Custom Compliance](MMS%20Miami%202023/Custom%20Compliance/) | Historical scripts. Compare with the [maintained pairs](https://github.com/JayRHa/intune-custom-compliance-scripts). |
+| MMS MOA 2024 | [Analytics and examples](MMS%20Moa%202024/) | Historical notebooks and exports. Check dependencies before replaying. |
+| Workplace Ninja 2026 | [Intune AI Intelligence](Workplace%20Ninja%202026/) | Automation, Logic App and remediation examples with their own setup instructions. |
+
+The archive identifies these events by year. Exact session dates and recording links are unconfirmed.
+
 Get the source locally:
 
 ```bash
